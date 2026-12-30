@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "permeaflow"
+version = "0.2.2"
+description = "Audited free-energy membrane-permeability pipeline (PMF/ISD) with blocking pre-simulation audit gates"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+identity = ["rdkit>=2023.9"]
+
+[project.scripts]
+permeaflow = "permeaflow.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[project.urls]
+Homepage = "https://github.com/prifabiojorge/permeaflow"

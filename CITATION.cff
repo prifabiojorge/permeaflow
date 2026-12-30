@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use PermeaFlow, please cite it as below."
+title: "PermeaFlow: A Python Toolkit for Auditing Membrane Permeability Calculations from Molecular Dynamics Simulations"
+version: 0.2.2
+date-released: 2026-12-29
+license: Apache-2.0
+repository-code: "https://github.com/prifabiojorge/permeaflow"
+authors:
+  - family-names: "Ferreira"
+    given-names: "Fabio Jorge de Nazare"
+    orcid: "https://orcid.org/0000-0001-7251-8026"
+  - family-names: "Machado"
+    given-names: "Tallita Marques"
+  - family-names: "Guilhon-Simplicio"
+    given-names: "Fernanda"
+keywords:
+  - computational reproducibility
+  - inhomogeneous solubility-diffusion model
+  - umbrella sampling
+  - potential of mean force
+  - position-dependent diffusivity
+  - positional autocorrelation
